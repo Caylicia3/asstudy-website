@@ -1,0 +1,61 @@
+/* Functional typography and controls are shared by every theme. */
+:root{--ui-text:16px;--ui-caption:14px;--control-height:44px}
+.shell-header nav .workspace-entry[aria-current='page']{color:var(--button-text)}
+body{font-size:var(--ui-text)}
+button,select{min-height:var(--control-height);font-size:var(--ui-text)}
+.shell-header{padding-block:22px;flex-wrap:wrap;row-gap:14px}
+.shell-header nav button{font-size:16px;min-height:44px}
+.shell-header nav .workspace-entry{min-width:204px;min-height:52px;font-size:20px;padding:10px 24px}
+.shell-header nav .workspace-entry svg{width:23px;height:23px}
+.header-actions button{font-size:15px;background:var(--surface-raised);border-color:var(--line);padding:8px 14px}
+.local-label{font-size:14px}
+.hero-date{font-size:16px;letter-spacing:1px;color:var(--text)}
+.hero>div>p{font-size:17px;color:var(--text);line-height:1.9}
+.hero-actions .primary{font-size:18px;min-height:48px;padding:10px 23px}
+.hero-actions>span{font-size:16px;color:var(--text)}
+.hero-actions small{font-size:14px;color:var(--muted);opacity:1}
+.hero-aside .art-credit{font-size:13px}
+.section-heading h2{font-size:25px}
+.section-heading>div:first-child>span{font-size:14px}
+.demo-label{background:var(--surface-raised);padding:4px 10px}
+.section-actions button{font-size:16px;min-height:44px;padding:8px 17px;background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.section-actions button:hover{background:color-mix(in srgb,var(--accent) 85%,var(--surface));color:var(--on-accent)}
+.section-actions select{font-size:16px;min-height:44px;background:var(--surface-raised);padding:8px 12px}
+.data-toggle{font-size:15px;color:var(--text);gap:8px}
+input[type=checkbox]{width:18px;height:18px}
+.metric-label{font-size:16px;color:var(--text)}
+.metric-value{font-size:40px}.metric-value small{font-size:16px}
+.widget h3{font-size:20px}.widget-head>span,.widget-subtitle{font-size:14px}
+.chart text{font-size:14px}.legend{font-size:15px;gap:15px}
+.data-details{font-size:14px}.data-details th,.data-details td{padding-block:6px}
+.file-info strong{font-size:17px}.file-info small{font-size:14px}.file-kind{font-size:12px}
+.quiet{font-size:15px;background:var(--surface-raised);border-color:var(--line)}
+.dashboard-footer,.dashboard-footer i{font-size:14px}.dashboard-footer>span:first-child{font-size:17px}
+.dialog-title h2{font-size:28px}.dialog-title p{font-size:15px}
+.dialog-title button,.dialog-bottom button{font-size:16px;min-height:44px;background:var(--surface-raised)}
+.theme-option strong{font-size:20px}.theme-option p{font-size:14px}
+.texture-switch{font-size:16px}.dialog-note{font-size:14px}
+.summary-settings h3,.settings-subheading{font-size:19px}
+.summary-choices{font-size:16px;gap:20px}.summary-order-item{font-size:14px}
+.summary-order-item button{font-size:14px;min-height:32px;padding:3px 7px}
+.widget-setting{grid-template-columns:minmax(0,1fr) 135px 190px;gap:12px}
+.widget-setting label{font-size:14px}.widget-setting select{font-size:16px;min-height:44px}
+.widget-actions button{font-size:14px;min-height:40px;padding:5px 10px;background:var(--surface-raised)}
+.settings{font-size:15px}.settings select{font-size:16px}.settings>span{font-size:14px}
+.settings input[type=file]{font-size:14px;max-width:220px}
+.reading-host .panel-tools{font-size:15px;height:52px}.reading-host .panel-tools strong{font-size:17px}
+.reading-host .zoom-reset{font-size:15px;min-height:32px;background:var(--surface-raised);padding:2px 7px}
+.reader-commandbar,.reader-commandbar>span small{font-size:15px}
+.view-switch button{font-size:14px;min-height:36px}.reader-commandbar #reset{font-size:14px}
+.reading-host .file-summary strong{font-size:17px}.reading-host .file-summary small{font-size:14px}
+.reading-host .chapter{font-size:16px}.reading-host .chapter>span,.reading-host .chapter>small{font-size:14px}
+.reading-host .chapter-label,.reading-host .subchapter,.reading-host .nav-tip{font-size:14px}
+.reading-host .chat-context,.reading-host .chat-context>span,.reading-host .date{font-size:14px}
+.reading-host .question p,.reading-host .answer{font-size:16px}.reading-host .attached{font-size:15px}
+.reading-host .attached small,.reading-host .answer-heading>span{font-size:14px}
+.reading-host .references>small,.reading-host .references button>span{font-size:14px}
+.reading-host .references button{font-size:15px;min-height:38px}
+.reading-host textarea{font-size:16px}.reading-host .composer>div>span,.reading-host .compose-note{font-size:13px}
+.reading-status{font-size:13px}.reading-host .paper-meta,.reading-host .canvas-hint{font-size:13px}
+@media(max-width:1150px){.section-heading{align-items:flex-start}.section-heading>div:first-child>span{font-size:13px}.metric-value{font-size:34px}.metric-value small{font-size:14px}.dashboard-footer{font-size:13px}}
+@media(max-width:950px){.shell-header{column-gap:20px}.header-actions{margin-left:auto;gap:7px}.shell-header nav{gap:18px}.shell-header nav .workspace-entry{min-width:180px;padding-inline:16px;font-size:18px}.wordmark{font-size:26px}.header-actions button{font-size:14px;padding-inline:10px}.section-heading{flex-wrap:wrap}.section-heading>div:first-child{flex-direction:row;align-items:center}.section-actions{margin-left:auto}.widget-setting{grid-template-columns:minmax(0,1fr) 120px 180px}.metric-label{font-size:15px}}

@@ -1,0 +1,26 @@
+/* Motion follows actions; no ambient or repeating animation is introduced. */
+:root { --motion-layout: 0ms; --motion-color: 0ms; }
+:root[data-motion='subtle'] { --motion-layout: 160ms; --motion-color: 140ms; }
+:root[data-motion='full'] { --motion-layout: 260ms; --motion-color: 220ms; }
+:root[data-motion='subtle'] #workspace,
+:root[data-motion='full'] #workspace {
+  transition: grid-template-columns var(--motion-layout) cubic-bezier(.2,.75,.25,1);
+}
+/* Pointer movement owns geometry; interpolation must never trail the pointer. */
+body.resizing #workspace,
+:root[data-motion='off'] #workspace { transition: none !important; }
+:root[data-motion='subtle'] :is(.primary,.workspace-entry),
+:root[data-motion='full'] :is(.primary,.workspace-entry) {
+  transition: background-color var(--motion-color) ease-out, color var(--motion-color) ease-out, filter 100ms ease-out;
+}
+:root:not([data-motion='off']) :is(.primary,.workspace-entry).motion-pressed { filter: brightness(.94); }
+:root[data-motion='off'] :is(.primary,.workspace-entry),
+:root[data-motion='off'] :is(#home-view,#reader-view,dialog,#widgets) { transition: none !important; }
+:root[data-motion='off'] *,
+:root[data-motion='off'] *::before,
+:root[data-motion='off'] *::after { animation: none !important; transition: none !important; }
+/* Bar animations operate inside their SVG box and do not affect chart labels. */
+#widgets svg rect[height][y] { transform-box: fill-box; transform-origin: center bottom; }
+@media (prefers-reduced-motion: reduce) {
+  #workspace, .primary, .workspace-entry, #home-view, #reader-view, dialog, #widgets { transition: none !important; }
+}

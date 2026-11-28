@@ -1,0 +1,40 @@
+/* Compact production memory dialog. Project management remains in the workbench. */
+#projects-dialog.memory-dialog{--memory-panel:var(--surface,#1b2330);--memory-soft:var(--surface-2,#232b38);--memory-edge:#526179;--memory-muted:var(--muted,#b3bfd2);width:min(640px,calc(100vw - 28px));max-height:calc(100dvh - 40px);padding:0;border:1px solid var(--memory-edge);border-radius:15px;background:var(--memory-panel);color:var(--ink,#edf2fa);font:14px/1.65 'Segoe UI','Microsoft YaHei',sans-serif;overflow:auto;box-shadow:0 22px 70px #0004}
+html[data-theme="light"] #projects-dialog.memory-dialog{--memory-panel:#fff;--memory-soft:#f4f6fa;--memory-edge:#b9c5d6;--memory-muted:#58677f;color:#223047}
+#projects-dialog.memory-dialog::backdrop{background:#0c15265c;backdrop-filter:blur(3px)}
+#projects-dialog.memory-dialog>.projects-heading{position:sticky;top:0;z-index:3;background:var(--memory-panel);display:flex;align-items:center;justify-content:space-between;padding:16px 20px;border-bottom:1px solid var(--memory-edge);margin:0;gap:12px}
+#projects-dialog.memory-dialog h2{font:600 18px/1.4 'Segoe UI','Microsoft YaHei',sans-serif;margin:0}
+#projects-dialog.memory-dialog button,#projects-dialog.memory-dialog input,#projects-dialog.memory-dialog select,#projects-dialog.memory-dialog textarea{font:inherit;letter-spacing:normal}
+#projects-dialog.memory-dialog button{min-height:36px;border-radius:7px;padding:5px 11px}
+#projects-dialog.memory-dialog .memory-tools{display:flex;gap:3px}
+#projects-dialog.memory-dialog .memory-icon{width:34px;height:36px;min-height:36px;padding:7px;border:1px solid transparent;background:none;color:var(--memory-muted);display:inline-flex;align-items:center;justify-content:center}
+#projects-dialog.memory-dialog .memory-icon:hover{background:var(--memory-soft);border-color:var(--memory-edge)}
+#projects-dialog.memory-dialog .memory-icon svg{width:17px;height:17px;flex:none}
+#projects-dialog.memory-dialog .memory-scope-row{padding:13px 20px;background:var(--memory-soft);border-bottom:1px solid var(--memory-edge);display:flex;align-items:center;gap:10px}
+#projects-dialog.memory-dialog .memory-scope-row>label{display:flex;gap:9px;align-items:center;font-size:12px;color:var(--memory-muted);margin:0}
+#projects-dialog.memory-dialog #memory-mode{width:180px;height:38px;margin:0;border:1px solid var(--memory-edge);border-radius:7px;background:var(--memory-panel);padding:0 10px;font-size:13px;color:inherit}
+#projects-dialog.memory-dialog #memory-switch{min-height:36px;padding:5px 10px;font-size:12px}
+#projects-dialog.memory-dialog .memory-context{margin-left:auto;color:var(--memory-muted);font-size:12px;max-width:150px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#projects-dialog.memory-dialog .memory-dialog-body{padding:4px 20px 12px;min-height:90px}
+#projects-dialog.memory-dialog .projects-memory{margin:0;padding:0;border:0}
+#projects-dialog.memory-dialog .projects-memory-row{padding:15px 0;border:0;border-bottom:1px solid var(--memory-edge);margin:0;border-radius:0;background:none}
+#projects-dialog.memory-dialog .projects-memory-row>p:first-child{font-size:14px;line-height:1.9;margin:0 0 6px}
+#projects-dialog.memory-dialog .projects-muted{font-size:12px;line-height:1.8;color:var(--memory-muted);margin:5px 0}
+#projects-dialog.memory-dialog .projects-memory-row>.projects-actions{display:flex;justify-content:flex-end;gap:4px;margin-top:-30px;position:relative}
+#projects-dialog.memory-dialog .projects-memory-row>.projects-muted{padding-right:82px}
+#projects-dialog.memory-dialog textarea{width:100%;background:var(--memory-soft);color:inherit;border:1px solid var(--memory-edge);border-radius:8px;padding:10px;min-height:85px;margin-top:10px;resize:vertical}
+#projects-dialog.memory-dialog .memory-options{margin-top:12px;color:var(--memory-muted);font-size:12px}
+#projects-dialog.memory-dialog .memory-options summary{cursor:pointer;min-height:30px}
+#projects-dialog.memory-dialog .memory-options .projects-check{font-size:12px}
+#projects-dialog.memory-dialog #memory-scope-status:empty,#projects-dialog.memory-dialog #projects-status:empty{display:none}
+#projects-dialog.memory-dialog #projects-status{font-size:12px;line-height:1.7;padding:0 20px;margin:8px 0;color:var(--accent,#b7a4ff)}
+#projects-dialog.memory-dialog .memory-dialog-footer{position:sticky;bottom:0;background:var(--memory-soft);padding:11px 20px;border-top:1px solid var(--memory-edge);display:flex;align-items:center;justify-content:space-between;gap:14px;border-radius:0 0 15px 15px}
+#projects-dialog.memory-dialog .memory-dialog-footer>.projects-muted{max-width:430px;overflow-wrap:anywhere;font-size:12px}
+#projects-dialog.memory-dialog #projects-close{background:var(--accent,#b7a4ff);color:var(--page,#151c27);padding:5px 16px;flex:none}
+#projects-dialog.memory-dialog .memory-more-menu{position:absolute;z-index:5;right:14px;top:61px;width:min(280px,calc(100% - 28px));padding:6px;background:var(--memory-panel);border:1px solid var(--memory-edge);border-radius:10px;box-shadow:0 15px 40px #0004;max-height:calc(100dvh - 150px);overflow:auto}
+#projects-dialog.memory-dialog .memory-more-menu>button{display:block;width:100%;text-align:left;background:none;border:0;font-size:13px;min-height:38px}
+#projects-dialog.memory-dialog .memory-more-menu>button:hover{background:var(--memory-soft)}
+#projects-dialog.memory-dialog #memory-clear,#projects-dialog.memory-dialog #memory-clear-all{color:#d4778a}
+#projects-dialog.memory-dialog pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
+#projects-dialog.memory-dialog [hidden]{display:none!important}
+@media(max-width:600px){#projects-dialog.memory-dialog>.projects-heading{padding:14px}#projects-dialog.memory-dialog .memory-scope-row{padding:12px 14px;flex-wrap:wrap}#projects-dialog.memory-dialog .memory-context{width:100%;max-width:100%;margin:0;padding-left:35px}#projects-dialog.memory-dialog .memory-dialog-body{padding-inline:14px}#projects-dialog.memory-dialog .memory-dialog-footer{padding:10px 14px}#projects-dialog.memory-dialog textarea{font-size:16px}}

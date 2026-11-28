@@ -1,0 +1,66 @@
+/* Components consume semantic tokens; material rendering stays outside component code. */
+:root {
+  --bg: #171918;
+  --surface: #232624;
+  --surface-raised: #2c302c;
+  --surface-soft: #1e211f;
+  --text: #e7e4da;
+  --muted: #b7baae;
+  --line: #42483f;
+  --accent: #d6bc88;
+  --accent-soft: #3d382b;
+  --on-accent: #29261e;
+  --chart-1: #d6bc88;
+  --chart-2: #9fb3a3;
+  --chart-3: #b49b8d;
+  --chart-4: #98a9b0;
+  --chart-5: #b2a4bd;
+  --shadow: 0px 18px 44px #00000038;
+  --radius: 16px;
+  --texture-opacity: .23;
+  --art-url: none;
+}
+body { isolation: isolate; background-color: var(--bg); color: var(--text); }
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: var(--texture-opacity);
+}
+[data-material='dots'] body::before {
+  background-image: radial-gradient(circle, var(--muted) .65px, transparent .9px);
+  background-size: 11px 11px;
+  mask-image: radial-gradient(ellipse at 65% 40%, black 10%, transparent 90%);
+}
+[data-material='canvas'] body::before {
+  background-image: repeating-linear-gradient(0deg, transparent 0px, transparent 3px, color-mix(in srgb, var(--muted) 22%, transparent) 3px, color-mix(in srgb, var(--muted) 22%, transparent) 4px), repeating-linear-gradient(90deg, transparent 0px, transparent 4px, color-mix(in srgb, var(--muted) 19%, transparent) 4px, color-mix(in srgb, var(--muted) 19%, transparent) 5px);
+}
+[data-material='paper'] body::before {
+  background-image: radial-gradient(ellipse at 20% 30%, var(--muted) .5px, transparent .85px), radial-gradient(ellipse at 65% 70%, color-mix(in srgb, var(--muted) 50%, transparent) .5px, transparent 1px);
+  background-size: 7px 9px, 13px 11px;
+}
+.art-frame {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background-color: var(--surface-soft);
+  background-image: var(--art-url);
+  background-size: cover;
+  background-position: center 50%;
+  border-radius: max(6px, calc(var(--radius) - 5px));
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--text) 16%, transparent), inset 0 0 0 7px color-mix(in srgb, var(--bg) 45%, transparent);
+}
+.art-frame::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(180deg, transparent 20%, color-mix(in srgb, var(--bg) 15%, transparent) 60%, color-mix(in srgb, var(--bg) 65%, transparent));
+}
+.art-frame > * { position: relative; z-index: 1; }
+.art-credit { font-size: 12px; color: var(--muted); line-height: 1.6; }
+[data-art='false'] .art-credit { display: none; }
+@media (prefers-reduced-transparency: reduce) { body::before { opacity: 0; } }
+@media (forced-colors: active) { body::before, .art-frame::after { display: none; } }

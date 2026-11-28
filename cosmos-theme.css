@@ -1,0 +1,53 @@
+/* The same violet accents as the learning workspace. */
+:root{--cosmos-bg:#110d20;--cosmos-accent:#b7a4ff;--cosmos-bright:#6a57f2;--cosmos-text:#f2eefb;--cosmos-muted:#c3b9d5}
+html{scrollbar-color:#77669b var(--cosmos-bg)}
+::selection{background:var(--cosmos-accent);color:#211736}
+button:focus-visible,a:focus-visible,input:focus-visible{outline-color:var(--cosmos-accent)}
+.hero h1 span{color:#e0d5ff}.tiny-line{background:var(--cosmos-accent)}
+.hero .light{background:#e9e1ff;color:#2c2048}.hero .light:hover{background:#f2edff}
+.hero:after{background:linear-gradient(transparent,var(--cosmos-bg))}
+/* Apply the approved violet garden grade to both moving footage and its poster.
+   Foliage shifts to plum; flowers retain soft lavender and warm pink highlights. */
+.hero{background:#18101f}
+.forest{filter:url(#garden-violet-grade) brightness(.86) saturate(.86)}
+.hero:before{background:linear-gradient(90deg,#10091be8 0%,#140d20a3 37%,#1910252c 73%),linear-gradient(0deg,#110d20 0%,transparent 25%,transparent 85%,#120b1c55)}
+.foreground{background:radial-gradient(ellipse at 1% 30%,#47265e30,transparent 45%)}
+.hero-copy>p{color:#ded4e8}.hero-caption{color:#cbbbd9}.scroll-hint{color:#cbbbd9}
+.cosmos{background:var(--cosmos-bg);color:var(--cosmos-text)}
+.cosmos:before{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;mask-image:none;background:linear-gradient(var(--cosmos-bg),transparent 9%,transparent 92%,var(--cosmos-bg)),linear-gradient(#100b1f40,#100b1f5c)}
+.cosmos-sky{position:absolute;inset:0;z-index:-2;overflow:clip;pointer-events:none}
+.cosmos-sky .feature-starfield{position:absolute;display:block;top:0;width:100%;height:100vh;max-height:none;object-fit:cover;object-position:center;z-index:auto;mask-image:none;filter:brightness(.58) saturate(.72);will-change:transform}
+#experience{isolation:auto;overflow:visible}#experience:before{content:none}
+.garden-features{color:var(--cosmos-text)}
+.gf-heading p,.gf-heading-note,.gf-footnote{color:var(--cosmos-muted)}
+.gf-card{background:#29213d;box-shadow:0 10px 30px #09041430}
+.gf-card:before{background:linear-gradient(135deg,#b7a4ff24,transparent 52%,#8e73db17)}
+.gf-card:hover{box-shadow:0 18px 38px #09041455}
+.gf-card-top{color:#ded5ef}.gf-card-top>span:last-child:not(:first-child){color:#c3b5d9}.gf-card-top svg{stroke:#d8c9ff}
+.gf-card p{color:#d0c5e1}.gf-tags span{color:#ded3ef;background:#b7a4ff0d;border-color:#cbb4ff24}
+.gf-read{background:linear-gradient(155deg,#443758,#2d243f 55%,#271e38)}
+.gf-project{background:linear-gradient(120deg,#3b2e50,#30253f 60%,#4a385e)}
+.gf-ask{background:linear-gradient(145deg,#3c2f53,#291e3e)}
+.gf-edit{background:linear-gradient(135deg,#453658,#2e2341)}
+.gf-document-back{background:#8c7ba5}.gf-document{color:#3b2956}
+.gf-doc-toolbar{color:#77608e;border-color:#47275d1c}.gf-doc-toolbar>i{background:#b7a4cf}
+.gf-doc-body small{color:#826899}.gf-doc-body p{color:#6f577f}
+.gf-equation{background:#b7a4ff33}.gf-text-lines i{background:#8a719d50}
+.gf-page-badge{background:#342447ec;border-color:#b7a4ff3d;color:#ddcff0}
+.gf-doc-selection{background:#9f7af52b;border-color:#8051c340}
+.gf-map>svg{stroke:#c5a9f369}.gf-map-traveller{fill:#e4d5ff}
+.gf-map span{background:#45305be8;color:#e9dcff;border-color:#cbb1f43d;box-shadow:0 5px 15px #16062120}
+.gf-selected-text{background:#b7a4ff1f;border-color:#b7a4ffb3;color:#eee5ff}.gf-selected-text>i{background:#d0bfff}
+.gf-question-chip{background:#59416fd6}.gf-question-chip>span{color:#ede0ff}
+.gf-edit-line.before{color:#ccbad8;text-decoration-color:#c7a2dfa8}.gf-edit-line.after{color:#e8d8ff;background:#b7a4ff24}
+.gf-edit-status{color:#d0bce6}.gf-edit-status>span{background:var(--cosmos-accent)}
+.garden-book-section{color:var(--cosmos-text)}.garden-book-section .book-description{color:var(--cosmos-muted)}
+.book-navigation button{background:#21172e9c;border-color:#b7a4ff4d;color:#f1eaff}.book-navigation button:hover{background:#4a355e}
+.book-page-title{color:#e4d9f3}.book-page-title small{color:#bbaacd}
+.book-navigation button:focus-visible{outline-color:var(--cosmos-accent)}
+.sc-heading h3{color:var(--cosmos-text)}.sc-ranges{background:#39294b44;border-color:#b7a4ff30}.sc-ranges button{color:#d1c3e5}.sc-ranges button.is-selected{color:#211934}
+.sc-metrics>div>span,.sc-legends button,.sc-secondary-title small,.sc-composition>div,.sc-note,.sc-empty{color:#c3b3d5}
+.sc-chart-heading>span,.sc-secondary-title{color:#ddd1ec}.sc-grid path{stroke:#c8b4f021}.sc-grid text,.sc-axis text{fill:#c3b1d5}
+.sc-dots circle,.sc-markers circle{stroke:var(--cosmos-bg)}.sc-tooltip{background:#291c3cf5;border-color:#b7a4ff4d;color:#d8c8ed}.sc-secondary{border-color:#b7a4ff29}.sc-heat button{border-color:#b7a4ff26}
+footer{background:linear-gradient(var(--cosmos-bg),#0e0b16)}
+.footer-manifesto p{color:#ebe2f7}.footer-manifesto>span,.footer-start .footer-tagline{color:var(--cosmos-muted)}

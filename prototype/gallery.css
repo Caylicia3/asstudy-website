@@ -1,0 +1,15 @@
+/* Crop the photographic backing outside the visible frame; keep source artwork intact. */
+.art-frame{background-size:108% auto;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--text) 15%,transparent)}
+.theme-mini.has-art{background-size:110% auto}
+[data-art='true'] .reading-art-frame{position:relative;isolation:isolate;overflow:hidden;background:none;padding:30px;border:0}
+[data-art='true'] .reading-art-frame::before{content:"";position:absolute;inset:0;z-index:-2;background-image:var(--art-url);background-size:cover;background-position:center;transform:scale(1.085);pointer-events:none}
+[data-art='true'] .reading-art-frame::after{content:"";position:absolute;inset:0;z-index:-1;background:color-mix(in srgb,var(--bg) 14%,transparent);pointer-events:none}
+[data-art='true'] .reading-host .workspace{background:transparent;box-shadow:0 6px 20px #0002;border-radius:10px}
+[data-art='true'] .reading-host .outline,
+[data-art='true'] .reading-host .chat{background:color-mix(in srgb,var(--surface) 93%,transparent)}
+[data-art='true'] .reading-host .reader{background:color-mix(in srgb,var(--surface-soft) 48%,transparent)}
+[data-art='true'] .reading-host .panel-tools{background:color-mix(in srgb,var(--surface-soft) 92%,transparent)}
+[data-art='true'] .reading-host .paper{max-width:660px;box-shadow:0 8px 24px #0003}
+[data-art='true'] .reading-host .splitter{background:color-mix(in srgb,var(--bg) 65%,transparent)}
+[data-art='true'] .reading-host .document-scroll{padding-inline:32px}
+@media(max-width:1100px){[data-art='true'] .reading-art-frame{padding:18px}[data-art='true'] .reading-host .document-scroll{padding-inline:18px}}

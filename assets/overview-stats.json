@@ -1,0 +1,47 @@
+{
+  "documents": 3,
+  "projects": 4,
+  "notes": null,
+  "readingMinutes": null,
+  "recent": [
+    {
+      "date": "2026-11-27T14:15:52.434Z",
+      "page": 1,
+      "type": "PPTX"
+    },
+    {
+      "date": "2026-11-26T06:05:02.675Z",
+      "page": 1,
+      "type": "PPTX"
+    }
+  ],
+  "imports": [
+    {
+      "date": "2026-11-25",
+      "count": 1
+    },
+    {
+      "date": "2026-11-26",
+      "count": 1
+    },
+    {
+      "date": "2026-11-27",
+      "count": 1
+    }
+  ],
+  "projectActivity": [
+    {
+      "date": "2026-11-25",
+      "count": 1
+    },
+    {
+      "date": "2026-11-26",
+      "count": 1
+    },
+    {
+      "date": "2026-11-27",
+      "count": 2
+    }
+  ],
+  "recentDocCount": 2
+}
