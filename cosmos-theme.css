@@ -51,3 +51,8 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline-color:var(--cos
 .sc-dots circle,.sc-markers circle{stroke:var(--cosmos-bg)}.sc-tooltip{background:#291c3cf5;border-color:#b7a4ff4d;color:#d8c8ed}.sc-secondary{border-color:#b7a4ff29}.sc-heat button{border-color:#b7a4ff26}
 footer{background:linear-gradient(var(--cosmos-bg),#0e0b16)}
 .footer-manifesto p{color:#ebe2f7}.footer-manifesto>span,.footer-start .footer-tagline{color:var(--cosmos-muted)}
+body{background:#0e0b16}
+.site-shell{background:var(--cosmos-bg)}
+footer{color:var(--cosmos-text)}
+.footer-start>p{color:var(--cosmos-text)}
+.footer-bottom{color:var(--cosmos-muted);border-color:#b7a4ff29}
